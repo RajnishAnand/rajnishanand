@@ -69,9 +69,7 @@ Currently focused on:
 </summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2034%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -88,21 +86,21 @@ Currently focused on:
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                453 commits         █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
-🌆 Daytime                876 commits         █████████░░░░░░░░░░░░░░░░   36.61 % 
-🌃 Evening                783 commits         ████████░░░░░░░░░░░░░░░░░   32.72 % 
-🌙 Night                  281 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.74 % 
+🌞 Morning                453 commits         █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
+🌆 Daytime                876 commits         █████████░░░░░░░░░░░░░░░░   36.59 % 
+🌃 Evening                783 commits         ████████░░░░░░░░░░░░░░░░░   32.71 % 
+🌙 Night                  282 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.78 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   244 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
+Monday                   244 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
 Tuesday                  338 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-Wednesday                379 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+Wednesday                379 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
 Thursday                 314 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.12 % 
-Friday                   350 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
+Friday                   351 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.66 % 
 Saturday                 387 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.17 % 
-Sunday                   381 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
+Sunday                   381 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.91 % 
 ```
 
 
@@ -110,34 +108,17 @@ Sunday                   381 commits         ████░░░░░░░�
 
 ```text
 🔥 Editors: 
-Neovim                   1 hr 38 mins        ██████████████████████░░░   89.48 % 
-OpenCode                 11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
+Neovim                   9 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 48 mins (98.87%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 228,806 Input Tokens, 35,722 Output Tokens
-
-💵 $0.37 Estimated AI Cost This Week
-
-🧠 4 AI Sessions, 35 AI Prompts
-
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 91 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 31/10/2026 21:46:45 UTC
+ Last Updated on 12/12/2026 05:49:11 UTC
 <!--END_SECTION:waka-->
 
 </details>
